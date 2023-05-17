@@ -48,7 +48,6 @@ Opdaterer en auktion i databasen.
 ```
 
 ## Dependencies & Packages
-* BCrypt.net
 * MongoDB.driver
 * NLog
 * NLog.Web.AspNetCore
