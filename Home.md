@@ -22,7 +22,7 @@ Modtager et JSON-dokument med denne format:
 ```
 
 
-### [GET] /AuctionPlanningService/[getauction/{auctionID}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L41)
+### [GET] /AuctionPlanningService/[getauction/{auctionID}](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Controllers/AuctionPlanningService.cs#L41)
 
 Henter en specifik auktion fra databasen ud fra auctionsID.
 <br>Returnerer alt information om auktionen med det tilhørende AuktionID.
