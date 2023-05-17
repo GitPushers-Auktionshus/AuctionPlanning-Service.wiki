@@ -5,7 +5,7 @@
 
 ## API Endpoints
 
-### [POST] /AuctionPlanningService/[addAuction](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L55)
+### [POST] /AuctionPlanningService/[addAuction](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L99)
 
 Opretter en ny auktionsplan i databasen.
 Modtager et JSON-dokument med denne format:
@@ -22,18 +22,18 @@ Modtager et JSON-dokument med denne format:
 ```
 
 
-### [GET] /AuctionPlanningService/[getauction/{auctionID}](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Controllers/AuctionPlanningService.cs)
+### [GET] /AuctionPlanningService/[getauction/{auctionID}](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L179)
 
 Henter en specifik auktion fra databasen ud fra auctionsID.
 <br>Returnerer alt information om auktionen med det tilhørende AuktionID.
 
-### [GET] /AuctionPlanningService/[getAll](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L48)
+### [GET] /AuctionPlanningService/[getAll](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L129)
 Henter alle auktioner fra databasen og returnere dem i en liste.
 
-### [DELETE] /AuctionPlanningService/[deleteAuction/{auctionID}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L51)
+### [DELETE] /AuctionPlanningService/[deleteAuction/{auctionID}](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L150)
 Sletter en auktion fra databasen med samme auktionsID som sendes med i stien.
 
-### [PUT] /AuctionPlanningService/[updateauction/{auctionID}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L60)
+### [PUT] /AuctionPlanningService/[updateauction/{auctionID}](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L206)
 Opdaterer en auktion i databasen.
 <br>Modtager et JSON-dokument med denne format:
 ```
@@ -44,15 +44,6 @@ Opdaterer en auktion i databasen.
   "EndDate": "2023-05-20T12:00:00",
   "Views": 241,
   "ArticleID": "66"
-}
-```
-
-### [PUT] /users/[updatePassword/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L70)
-Opdaterer en brugers password i databasen.
-<br>Modtager et JSON-dokument med denne format:
-```
-{
-	"Password": "string",
 }
 ```
 
