@@ -5,7 +5,7 @@
 
 ## API Endpoints
 
-### [POST] /AuctionPlanningService/[addAuction](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L55)
+### [POST] /AuctionPlanningService/[addAuction](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/develop/AuctionPlanningServiceAPI/Service/MongoDBService.cs#L55)
 
 Opretter en ny auktionsplan i databasen.
 Modtager et JSON-dokument med denne format:
