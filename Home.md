@@ -38,12 +38,9 @@ Opdaterer en auktion i databasen.
 <br>Modtager et JSON-dokument med denne format:
 ```
 {
-  "HighestBid": 1000,
-  "BidCounter": 79,
-  "StartDate": "2023-05-15T12:00:00",
-  "EndDate": "2023-05-20T12:00:00",
-  "Views": 241,
-  "ArticleID": "66"
+  "StartDate": "2040-05-10T13:00:00",
+  "EndDate": "2069-05-02T19:00:00",
+  "ArticleID": "646c69fc35339888a6b1c5b7"
 }
 ```
 
