@@ -11,12 +11,9 @@ Opretter en ny auktionsplan i databasen.
 Modtager et JSON-dokument med denne format:
 ```
 {
-  "HighestBid": 25000,
-  "BidCounter": 69,
-  "StartDate": "2023-05-15T12:00:00",
-  "EndDate": "2023-05-20T12:00:00",
-  "Views": 61,
-  "ArticleID": "66"
+  "StartDate": "2022-01-01T12:00:00",
+  "EndDate": "2040-01-02T14:00:00",
+  "ArticleID": "646c69fc35339888a6b1c5b7"
 }
 
 ```
