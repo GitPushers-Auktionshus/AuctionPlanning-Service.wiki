@@ -41,6 +41,17 @@ Opdaterer en auktion i databasen.
 }
 ```
 
+### [GET] /AuctionPlanningService/[categories/{categoryCode}](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/fff66aa0fb4d01ee774ca9d53676ab4b972c2867/AuctionPlanningServiceAPI/Controllers/AuctionPlanningController.cs#LL70C5-L70C11)
+
+Henter alle auktioner der matcher kategorikoden fra databasen og returnerer dem i en liste.
+
+### [GET] /AuctionPlanningService/[getAllActive](https://github.com/GitPushers-Auktionshus/AuctionPlanning-Service/blob/fff66aa0fb4d01ee774ca9d53676ab4b972c2867/AuctionPlanningServiceAPI/Controllers/AuctionPlanningController.cs#LL63C7-L63C7)
+
+Henter alle aktive auktioner fra databasen og returnerer dem i en liste.
+
+
+Henter alle auktioner der matcher kategorikoden fra databasen og returnerer dem i en liste.
+
 ## Dependencies & Packages
 * MongoDB.driver
 * NLog
